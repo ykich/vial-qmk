@@ -35,6 +35,16 @@
     "[json]": {
         "editor.formatOnSave": false
     },
+    "git.ignoredRepositories": [
+        "lib/chibios",
+        "lib/chibios-contrib",
+        "lib/googletest",
+        "lib/lufa",
+        "lib/vusb",
+        "lib/printf",
+        "lib/pico-sdk",
+        "lib/lvgl"
+    ],
     "clangd.arguments": ["--header-insertion=never"],
     "json.schemas": [
         {
